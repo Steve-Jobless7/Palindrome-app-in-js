@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Im creating a palindrome app which will check wether my message is a palindrome or not</h1> 
+   <script>
+    function palindrome(myString){
+        var cleanInput = myString.replace(/[^A-Z0-9]/ig,"").toLowerCase();
+        var reversedInput = cleanInput.split('').reverse().join('');
+        if (cleanInput===reversedInput){
+            document.write('<div>' + myString +" is a palindrome </div>")
+            
+        }
+        else{
+            document.write('<div>' + myString + " is not a palindrome </div>")
+        }
+    }
+    palindrome("madam")
+    palindrome("carrot")
+     palindrome("Wow")
+      palindrome("Enzo")
+    
+   </script>
+</body>
+</html>
